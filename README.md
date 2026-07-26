@@ -1,6 +1,6 @@
 # Hi there, I'm Shouq Al-Dawsari 👋 
 
-### 🛡️ Cybersecurity & DFIR Specialist
+### 🛡️ Cybersecurity Specialist
 
 Driven Cybersecurity Analyst with hands-on experience in Digital Forensics & Incident Response (DFIR), Vulnerability Management, and GRC compliance. Passionate about threat analysis, network forensic investigation, and developing defensive security mechanisms.
 
@@ -11,7 +11,6 @@ Driven Cybersecurity Analyst with hands-on experience in Digital Forensics & Inc
 * **DFIR & Threat Analysis:** Magnet AXIOM, Volatility, Wireshark, Snort (IDS/IPS), FTK, Autopsy, ANY.RUN, YARA Rules.
 * **Vulnerability & Web Security:** Qualys VMDR, Burp Suite, MobSF, hping3.
 * **GRC & Frameworks:** NCA Frameworks (ECC, DCC, OSMAC), ISO 27001, Risk Assessment.
-* **Systems & Scripting:** Linux / Kali Linux, Python, Bash, Git & GitHub.
 
 ---
 
