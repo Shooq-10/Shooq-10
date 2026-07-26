@@ -1,6 +1,6 @@
 # Hi there, I'm Shouq Al-Dawsari 👋 
 
-### 🛡️ Cybersecurity Specialist
+###  Cybersecurity Specialist
 
 Driven Cybersecurity Analyst with hands-on experience in Digital Forensics & Incident Response (DFIR), Vulnerability Management, and GRC compliance. Passionate about threat analysis, network forensic investigation, and developing defensive security mechanisms.
 
