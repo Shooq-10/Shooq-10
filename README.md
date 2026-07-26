@@ -16,7 +16,7 @@ Driven Cybersecurity Analyst with hands-on experience in Digital Forensics & Inc
 
 ### 🔭 Featured Projects
 
-* 🛠️ **[vaxbox]([https://github.com/Shooq-10/vaxbox](https://github.com/Shooq-10/Active_Deception_Vaccine))** – Automated sandbox simulation environment for analyzing malware behavior and dynamic execution.
+* 🛠️ **[vaxbox]([https://github.com/Shooq-10/Active_Deception_Vaccine])** – Automated sandbox simulation environment for analyzing malware behavior and dynamic execution.
 * 📱 **Mobile Security Assessment** – Static and dynamic security analysis on the AndroGoat application using MobSF and Jadx.
 * 🌐 **Network Intrusion & DoS Simulation** – Simulating DoS attacks via hping3 and measuring threat impact with Wireshark and Snort custom rules.
 
