@@ -1,4 +1,4 @@
-# Hi there, I'm Shouq Al-Dawsari 👋 
+# Hi there, I'm Shouq Al-Dawsari 
 
 ###  Cybersecurity analyst
 
