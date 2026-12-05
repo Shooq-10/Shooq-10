@@ -32,4 +32,4 @@ Driven Cybersecurity Analyst with hands-on experience in Digital Forensics & Inc
 
 📫 **How to reach me:**  
 * 📧 Email: shooqm.700@gmail.com
-* 💼 LinkedIn: [Shouq Al-Dawsari](https://linkedin.com/in/your-linkedin-profile)
+* 💼 LinkedIn: [Shouq Al-Dawsari](https://www.linkedin.com/in/shouq-aldawsari-1745122aa)
