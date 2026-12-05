@@ -23,11 +23,13 @@ Driven Cybersecurity Analyst with hands-on experience in Digital Forensics & Inc
 ---
 
 ### 📜 Certifications
+* **eJPTv2**
+* **eCDFP**
 * **CompTIA Security+ (SY0-701)**
 * **Qualys VMDR Certified Specialist**
 
 ---
 
 📫 **How to reach me:**  
-* 📧 Email: shooqmubarak777@gmail.com
+* 📧 Email: shooqm.700@gmail.com
 * 💼 LinkedIn: [Shouq Al-Dawsari](https://linkedin.com/in/your-linkedin-profile)
